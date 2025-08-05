@@ -1,5 +1,7 @@
 # AI Translate CV
 
+The initial version of [AI Translate CV](https://aitranslate.cv/), an AI translation website template with full SaaS functionality, is an AI starter suitable for beginners.
+
 A professional AI-powered translation website with multiple language model support and tiered access system.
 
 > 📖 **中文文档**: [README-zh.md](./README-zh.md) | **English Documentation**: README.md
